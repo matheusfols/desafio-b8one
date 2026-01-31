@@ -4,6 +4,7 @@ Esse projeto foi feito pro desafio técnico de front-end da B8one. É uma vitrin
 
 ## O que eu fiz
 
+- Criei a rota `/` com a página inicial simples com link para a página de ofertas
 - Criei a rota `/ofertas` com a vitrine de produtos
 - Banner no topo da página
 - Listagem de produtos com imagem, nome, preço e botão de comprar
@@ -42,7 +43,7 @@ Usei a API da Platzi (https://fakeapi.platzi.com/) pra pegar os produtos e categ
 
 ## Deploy
 
-Link da Vercel: [colocar o link aqui]
+Link da Vercel: (https://desafio-b8one-omega.vercel.app/)
 
 ---
 
